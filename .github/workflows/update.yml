@@ -1,7 +1,7 @@
 
 name: Update first 1000 configs
 
-on:
+'on':
   workflow_dispatch:
   schedule:
     - cron: "17 */6 * * *"
