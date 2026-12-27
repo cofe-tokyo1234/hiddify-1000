@@ -9,7 +9,7 @@ SOURCE_URL = (
     "https://raw.githubusercontent.com/barry-far/V2ray-config/"
     "main/All_Configs_base64_Sub.txt"
 )
-LIMIT = 1000
+LIMIT = 250
 PROTOCOLS = ("vless://", "vmess://", "trojan://", "ss://", "ssr://",
              "hy2://", "hysteria2://", "tuic://", "warp://")
 
